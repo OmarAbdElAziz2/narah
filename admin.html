@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>لوحة المشرف — نارَة</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#6b1d1a" />
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+  <header class="abar">
+    <div class="abar-inner">
+      <a class="abar-brand" href="index.html">
+        <span class="brand-latin">NARAH</span>
+        <span class="brand-ar">نارَة</span>
+        <span class="tag">لوحة المشرف</span>
+      </a>
+      <div class="abar-actions">
+        <a class="ghost" href="index.html">الموقع</a>
+        <a class="ghost" href="account.html">حسابي</a>
+        <button class="ghost" id="logoutBtn" type="button" hidden>خروج</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- login -->
+    <section id="loginView" class="login-card" hidden>
+      <h1>دخول المشرف</h1>
+      <p class="login-sub">من هنا تدير الطلبات والمنيو والفروع وإعدادات الموقع.</p>
+      <form id="loginForm" class="form">
+        <label>البريد الإلكتروني<input id="adminEmail" type="email" required autocomplete="username" dir="ltr" /></label>
+        <label>كلمة المرور<input id="adminPassword" type="password" required autocomplete="current-password" /></label>
+        <p class="error" id="loginError" hidden></p>
+        <button class="btn" type="submit">دخول</button>
+      </form>
+      <div class="login-hint">
+        <b>حساب المشرف التجريبي:</b> <code>admin@narah.sa</code> / <code>Admin@2026</code>
+      </div>
+    </section>
+
+    <!-- dashboard -->
+    <section id="dashView" hidden>
+      <nav class="tabs" id="tabs" aria-label="أقسام اللوحة">
+        <button class="tab" data-tab="overview" aria-selected="true" type="button">نظرة عامة</button>
+        <button class="tab" data-tab="orders" type="button">الطلبات <span class="tab-count" id="tabOrdersCount"></span></button>
+        <button class="tab" data-tab="menu" type="button">المنيو</button>
+        <button class="tab" data-tab="categories" type="button">الأقسام</button>
+        <button class="tab" data-tab="branches" type="button">الفروع</button>
+        <button class="tab" data-tab="settings" type="button">الإعدادات</button>
+      </nav>
+
+      <!-- overview -->
+      <section class="panel" id="panel-overview">
+        <div class="panel-head">
+          <h2>نظرة عامة</h2>
+          <p class="hint">أرقام اليوم من نفس البيانات اللي الموقع بيقرأها.</p>
+        </div>
+        <div class="stats" id="stats"></div>
+        <div class="panel-head" style="margin-top:26px">
+          <h2 style="font-size:20px">آخر الطلبات</h2>
+        </div>
+        <div class="table-wrap"><table class="table" id="latestTable"></table></div>
+      </section>
+
+      <!-- orders -->
+      <section class="panel" id="panel-orders" hidden>
+        <div class="panel-head">
+          <h2>الطلبات</h2>
+          <select id="orderFilter" class="mini-select">
+            <option value="all">كل الحالات</option>
+            <option value="new">جديد</option>
+            <option value="preparing">قيد التحضير</option>
+            <option value="delivering">في الطريق</option>
+            <option value="done">تم التسليم</option>
+            <option value="cancelled">ملغي</option>
+          </select>
+        </div>
+        <div class="table-wrap"><table class="table" id="ordersTable"></table></div>
+      </section>
+
+      <!-- menu -->
+      <section class="panel" id="panel-menu" hidden>
+        <div class="panel-head">
+          <h2>المنيو</h2>
+          <div class="panel-actions">
+            <input class="mini-select" id="menuSearch" type="search" placeholder="ابحث بالاسم…" />
+            <button class="btn btn-sm" type="button" id="newProductBtn">+ صنف جديد</button>
+          </div>
+        </div>
+        <div class="table-wrap"><table class="table" id="productsTable"></table></div>
+      </section>
+
+      <!-- categories -->
+      <section class="panel" id="panel-categories" hidden>
+        <div class="panel-head">
+          <h2>الأقسام</h2>
+          <button class="btn btn-sm" type="button" id="newCategoryBtn">+ قسم جديد</button>
+        </div>
+        <div class="table-wrap"><table class="table" id="categoriesTable"></table></div>
+      </section>
+
+      <!-- branches -->
+      <section class="panel" id="panel-branches" hidden>
+        <div class="panel-head">
+          <h2>الفروع</h2>
+          <button class="btn btn-sm" type="button" id="newBranchBtn">+ فرع جديد</button>
+        </div>
+        <div class="table-wrap"><table class="table" id="branchesTable"></table></div>
+      </section>
+
+      <!-- settings -->
+      <section class="panel" id="panel-settings" hidden>
+        <div class="panel-head">
+          <h2>إعدادات الموقع</h2>
+          <p class="hint">الاسم، الجوال، العنوان، ساعات العمل، والتوصيل — تتغير في كل صفحات الموقع.</p>
+        </div>
+        <form id="settingsForm" class="form-grid" novalidate></form>
+        <p class="error" id="settingsError" hidden></p>
+        <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
+          <button class="btn" type="submit" form="settingsForm">حفظ الإعدادات</button>
+          <button class="btn ghost-btn" type="button" id="resetBtn">رجّع البيانات الأصلية</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- modal -->
+  <div class="overlay" id="overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">تعديل</h3>
+        <button class="modal-x" type="button" id="modalClose" aria-label="إغلاق">×</button>
+      </div>
+      <form id="modalForm" class="form-grid" novalidate></form>
+      <p class="error" id="modalError" hidden></p>
+      <div class="modal-foot">
+        <button class="btn" type="submit" form="modalForm" id="modalSave">حفظ</button>
+        <button class="btn ghost-btn" type="button" id="modalCancel">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- confirm -->
+  <div class="overlay" id="confirmOverlay" hidden>
+    <div class="modal modal-sm" role="alertdialog" aria-modal="true">
+      <div class="modal-head"><h3>تأكيد الحذف</h3></div>
+      <p class="confirm-text" id="confirmText"></p>
+      <div class="modal-foot">
+        <button class="btn danger" type="button" id="confirmYes">نعم، احذف</button>
+        <button class="btn ghost-btn" type="button" id="confirmNo">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <footer class="abar-foot">
+    <div class="abar-inner">
+      <span>لوحة نارَة — إدارة الموقع والطلبات</span>
+      <span class="credit">تصميم وتطوير <a href="https://github.com/OmarAbdElAziz2" target="_blank" rel="noopener">Omar Abdelaziz</a></span>
+    </div>
+  </footer>
+
+  <script>window.API_BASE = '';</script>
+  <script src="js/seed-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

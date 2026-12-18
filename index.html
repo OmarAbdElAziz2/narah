@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>نارَة — بيتزا على نار الحطب | الرياض</title>
+  <meta name="description" content="نارَة: بيتزا على نار الحطب في الرياض. عجينة تتخمّر ٤٨ ساعة، فرن حطب على ٤٥٠ درجة، وتوصيل في ٤٥ دقيقة." />
+  <meta name="theme-color" content="#6b1d1a" />
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <div id="siteHeader"></div>
+
+  <main id="top">
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="img/hero.jpg" alt="بيتزا تخرج من فرن الحطب في نارَة" fetchpriority="high" />
+      </div>
+      <div class="wrap">
+        <div class="hero-inner">
+          <span class="hero-kicker" id="heroKicker">مخبوزة على ٤٥٠ درجة، على حطب بلوط</span>
+          <h1 id="heroTitle">بيتزا على نار الحطب</h1>
+          <p class="hero-sub" id="heroSub"></p>
+          <div class="hero-actions">
+            <a class="btn" href="menu.html">اطلب من المنيو</a>
+            <a class="btn btn-ghost" href="#branches" style="color:var(--cream);border-color:rgba(251,242,228,.4)">شوف الفروع</a>
+          </div>
+          <div class="hero-meta" id="heroMeta"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- promise -->
+    <section class="promise" aria-label="وعد نارَة">
+      <div class="wrap" id="promiseStrip"></div>
+    </section>
+
+    <!-- branches -->
+    <section class="section branches" id="branches">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">فروعنا في الرياض</span>
+            <h2>ثلاث فروع، فرن واحد في كل واحد</h2>
+          </div>
+          <p>كل فرع فيه فرنه الحجري وطاقم يعجن ويخبز على الطلب. اختر الأقرب لك.</p>
+        </div>
+        <div class="branch-grid" id="branchGrid"></div>
+      </div>
+    </section>
+
+    <!-- most ordered -->
+    <section class="section" id="most">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">الأكثر طلباً</span>
+            <h2>اللي الناس تطلبه كل ليلة</h2>
+          </div>
+          <a class="section-link" href="menu.html">كل المنيو ←</a>
+        </div>
+        <div class="pgrid" id="mostGrid"></div>
+      </div>
+    </section>
+
+    <!-- story -->
+    <section class="section story" id="story">
+      <div class="wrap story-grid">
+        <div class="story-media">
+          <div class="main"><img src="img/story-oven.jpg" alt="الشيف عند فرن الحطب" loading="lazy" /></div>
+          <div class="inset"><img src="img/story-dough.jpg" alt="عجينة تتخمّر على الطاولة" loading="lazy" /></div>
+        </div>
+        <div class="story-body">
+          <span class="eyebrow">قصتنا</span>
+          <h2 id="storyTitle"></h2>
+          <div id="storyText"></div>
+          <div class="story-sign" id="storySign"></div>
+          <div class="story-stats" id="storyStats"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- reviews -->
+    <section class="section reviews" id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">تقييمات العملاء</span>
+            <h2>الناس حكمت</h2>
+          </div>
+          <p>تقييمات حقيقية من طلبات الرياض على قوقل وتطبيقنا.</p>
+        </div>
+        <div class="review-top">
+          <div class="rating-panel" id="ratingPanel"></div>
+          <div class="review-grid" id="reviewGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- cta -->
+    <section class="cta" id="contact">
+      <div class="bg"><img src="img/cta.jpg" alt="" loading="lazy" /></div>
+      <div class="wrap">
+        <div>
+          <h2 id="ctaTitle"></h2>
+          <p id="ctaBody"></p>
+        </div>
+        <div class="cta-actions" id="ctaActions"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script>window.API_BASE = '';</script>
+  <script src="js/seed-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

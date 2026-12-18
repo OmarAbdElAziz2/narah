@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>السلة والطلب — نارَة</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#6b1d1a" />
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <div class="crumbs"><a href="index.html">الرئيسية</a> / السلة</div>
+        <h1>السلة والطلب</h1>
+        <p>راجع طلبك، اكتب العنوان، وخلّي الفرن يشتغل. التوصيل داخل الرياض في ٤٥ دقيقة.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <div id="cartView">
+          <div class="cart-layout">
+            <div>
+              <div class="cart-list" id="cartList"></div>
+              <div id="emptyCart" hidden></div>
+
+              <form id="checkoutForm" style="margin-top:34px" novalidate>
+                <h2 style="font-size:28px;color:var(--maroon-deep);margin-bottom:6px">بيانات التوصيل</h2>
+                <p class="muted" style="font-size:14px;margin-bottom:18px">الدفع كاش أو بطاقة عند الاستلام.</p>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="cName">الاسم</label>
+                    <input id="cName" name="name" type="text" autocomplete="name" placeholder="مثال: نورة الحربي" />
+                  </div>
+                  <div class="field">
+                    <label for="cPhone">الجوال</label>
+                    <input id="cPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" dir="ltr" />
+                  </div>
+                  <div class="field">
+                    <label for="cArea">الحي</label>
+                    <select id="cArea" name="area"></select>
+                  </div>
+                  <div class="field">
+                    <label for="cBranch">الفرع الأقرب</label>
+                    <select id="cBranch" name="branch"></select>
+                  </div>
+                  <div class="field full">
+                    <label for="cAddress">العنوان بالتفصيل</label>
+                    <input id="cAddress" name="address" type="text" autocomplete="street-address" placeholder="الشارع، رقم المبنى، الدور" />
+                  </div>
+                  <div class="field full">
+                    <label for="cNotes">ملاحظات (اختياري)</label>
+                    <textarea id="cNotes" name="notes" placeholder="مثال: بدون فلفل حار، اتصل عند الوصول"></textarea>
+                  </div>
+                  <div class="field full">
+                    <label>طريقة الدفع</label>
+                    <div class="pay-options" id="payOptions">
+                      <label class="pay-option active"><input type="radio" name="payment" value="cash" checked /> كاش عند الاستلام</label>
+                      <label class="pay-option"><input type="radio" name="payment" value="card" /> بطاقة عند الاستلام</label>
+                    </div>
+                  </div>
+                </div>
+                <p class="form-error" id="formError" hidden></p>
+                <button class="btn btn-block" type="submit" id="placeBtn" style="margin-top:18px">تأكيد الطلب</button>
+              </form>
+            </div>
+
+            <aside class="summary" id="summary" aria-label="ملخص الطلب"></aside>
+          </div>
+        </div>
+
+        <div id="confirmView" hidden>
+          <div class="confirm">
+            <div class="tick">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5 10-11"/></svg>
+            </div>
+            <h1>وصلنا طلبك</h1>
+            <p id="confirmText"></p>
+            <div class="order-no" id="confirmNumber"></div>
+            <p style="margin-top:16px" id="confirmEta"></p>
+            <div class="actions">
+              <a class="btn" href="account.html">تابع طلباتي</a>
+              <a class="btn btn-ghost" href="menu.html">اطلب حاجة تانية</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script>window.API_BASE = '';</script>
+  <script src="js/seed-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

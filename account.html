@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حسابي وطلباتي — نارَة</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#6b1d1a" />
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <div class="crumbs"><a href="index.html">الرئيسية</a> / حسابي</div>
+        <h1>حسابي</h1>
+        <p>سجّل دخولك تشوف طلباتك وحالتها، أو افتح حساب جديد في نص دقيقة.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <!-- auth -->
+        <div id="authView" hidden>
+          <div class="auth-wrap">
+            <h1 id="authTitle">دخول</h1>
+            <p class="sub" id="authSub">سجّل دخولك عشان تشوف طلباتك السابقة.</p>
+
+            <form id="loginForm" class="form-grid" novalidate>
+              <div class="field">
+                <label for="loginEmail">البريد الإلكتروني</label>
+                <input id="loginEmail" name="email" type="email" autocomplete="username" placeholder="name@example.com" dir="ltr" />
+              </div>
+              <div class="field">
+                <label for="loginPassword">كلمة المرور</label>
+                <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="••••••" />
+              </div>
+              <p class="form-error" id="loginError" hidden></p>
+              <button class="btn btn-block" type="submit">دخول</button>
+            </form>
+
+            <form id="registerForm" class="form-grid" novalidate hidden>
+              <div class="field">
+                <label for="regName">الاسم</label>
+                <input id="regName" name="name" type="text" autocomplete="name" placeholder="الاسم الكامل" />
+              </div>
+              <div class="field">
+                <label for="regPhone">الجوال</label>
+                <input id="regPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" dir="ltr" />
+              </div>
+              <div class="field">
+                <label for="regEmail">البريد الإلكتروني</label>
+                <input id="regEmail" name="email" type="email" autocomplete="username" placeholder="name@example.com" dir="ltr" />
+              </div>
+              <div class="field">
+                <label for="regPassword">كلمة المرور</label>
+                <input id="regPassword" name="password" type="password" autocomplete="new-password" placeholder="٦ أحرف على الأقل" />
+              </div>
+              <p class="form-error" id="registerError" hidden></p>
+              <button class="btn btn-block" type="submit">افتح حساب</button>
+            </form>
+
+            <div class="login-hint">
+              <b>حساب تجريبي:</b> <code>demo@narah.sa</code> / <code>Demo@2026</code><br />
+              <b>حساب المشرف:</b> <code>admin@narah.sa</code> / <code>Admin@2026</code> (من صفحة <a href="admin.html">لوحة المشرف</a>)
+            </div>
+
+            <p class="auth-switch">
+              <span id="authSwitchText">ما عندك حساب؟</span>
+              <button type="button" id="authSwitch">افتح حساب جديد</button>
+            </p>
+          </div>
+        </div>
+
+        <!-- signed in -->
+        <div id="accountView" hidden>
+          <div class="account-head">
+            <div>
+              <h1>أهلاً <span id="accountName"></span></h1>
+              <p class="who" id="accountMeta"></p>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn btn-ghost" href="menu.html">اطلب تاني</a>
+              <button class="btn" type="button" id="logoutBtn">خروج</button>
+            </div>
+          </div>
+          <div class="orders" id="ordersList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script>window.API_BASE = '';</script>
+  <script src="js/seed-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

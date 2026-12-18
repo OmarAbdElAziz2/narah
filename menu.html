@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>المنيو — نارَة بيتزا على نار الحطب</title>
+  <meta name="description" content="منيو نارَة الكامل: بيتزا الحطب، مقبلات، سلطات، مشروبات وحلويات. أسعار بالريال السعودي." />
+  <meta name="theme-color" content="#6b1d1a" />
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <div class="crumbs"><a href="index.html">الرئيسية</a> / المنيو</div>
+        <h1>المنيو</h1>
+        <p id="menuIntro"></p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <div class="menu-toolbar">
+          <div class="tabs" id="menuTabs" role="tablist" aria-label="أقسام المنيو"></div>
+          <span class="count" id="menuCount"></span>
+        </div>
+        <div id="menuBody"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div class="cart-bar" id="cartBar">
+    <span class="txt"><b id="cartBarTotal"></b><span id="cartBarCount"></span></span>
+    <a class="btn btn-cream" href="cart.html">تمّم الطلب</a>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script>window.API_BASE = '';</script>
+  <script src="js/seed-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
