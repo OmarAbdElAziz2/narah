@@ -942,3 +942,9 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+
+/* brand mark */
+.brand{display:inline-flex;align-items:center;gap:.55rem}
+.brand-mark{width:34px;height:34px;display:block;flex:0 0 auto;border-radius:8px}
+.brand-mark--sm{width:24px;height:24px;border-radius:6px}

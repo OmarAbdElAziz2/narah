@@ -59,6 +59,7 @@
       '</div></div>' +
       '<header class="site-head"><div class="wrap">' +
         '<a class="brand" href="index.html" aria-label="' + esc(s.brandAr) + ' · الصفحة الرئيسية">' +
+          '<img class="brand-mark" src="img/brand/narah.svg" alt="" width="34" height="34" />' +
           '<span class="brand-latin">' + esc(s.brand) + '</span>' +
           '<span class="brand-ar">' + esc(s.brandAr) + '</span>' +
         '</a>' +
@@ -89,7 +90,7 @@
       '<footer class="site-foot"><div class="wrap">' +
         '<div class="foot-grid">' +
           '<div class="foot-brand">' +
-            '<span class="brand"><span class="brand-latin">' + esc(s.brand) + '</span> <span class="brand-ar">' + esc(s.brandAr) + '</span></span>' +
+            '<span class="brand"><img class="brand-mark brand-mark--sm" src="img/brand/narah.svg" alt="" width="24" height="24" /> <span class="brand-latin">' + esc(s.brand) + '</span> <span class="brand-ar">' + esc(s.brandAr) + '</span></span>' +
             '<p>' + esc(s.tagline) + '، ' + esc(s.address) + '. ' + esc(s.openHours) + '.</p>' +
           '</div>' +
           '<div class="foot-col"><h4>الموقع</h4><ul>' +
