@@ -113,7 +113,7 @@
         '</div>' +
         '<div class="foot-bottom">' +
           '<span>' + esc(s.footerNote) + ' © ' + new Date().getFullYear() + '</span>' +
-          '<span class="credit">تصميم وتطوير <a href="https://github.com/OmarAbdElAziz2" target="_blank" rel="noopener">Omar Abdelaziz</a></span>' +
+          '<span class="credit">تصميم وتطوير: عمر</span>' +
         '</div>' +
       '</div></footer>';
   }
