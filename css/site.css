@@ -453,8 +453,10 @@ button { cursor: pointer; }
   align-items: center;
   gap: 7px;
   line-height: 1;
+  white-space: nowrap;
   transition: background 0.16s ease;
 }
+.add-btn svg { width: 16px; height: 16px; flex: 0 0 auto; }
 .add-btn:hover { background: var(--ember); }
 .add-btn.added { background: #3f7a3f; }
 

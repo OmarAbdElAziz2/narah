@@ -13,7 +13,7 @@
 
   const settings = ui.settings();
   $('#menuIntro').textContent =
-    'كل بيتزا تخرج من فرن الحطب على ٤٥٠ درجة. الأسعار بالريال السعودي، والحد الأدنى للطلب ' +
+    'كل بيتزا تخرج من فرن الحطب على 450 درجة. الأسعار بالريال السعودي، والحد الأدنى للطلب ' +
     settings.minOrder + ' ' + settings.currency + '.';
 
   const categories = store.getCategories();

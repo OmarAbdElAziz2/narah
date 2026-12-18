@@ -114,7 +114,7 @@ router.post(
     if (!name || String(name).trim().length < 3) return res.status(400).json({ error: 'الاسم مطلوب' });
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(email || ''))) return res.status(400).json({ error: 'البريد غير صحيح' });
     if (!/^0?5\d{8}$/.test(String(phone || '').replace(/[\s-]/g, ''))) return res.status(400).json({ error: 'رقم الجوال غير صحيح' });
-    if (String(password || '').length < 6) return res.status(400).json({ error: 'كلمة المرور ٦ أحرف على الأقل' });
+    if (String(password || '').length < 6) return res.status(400).json({ error: 'كلمة المرور 6 أحرف على الأقل' });
     const exists = await User.findOne({ email: String(email).toLowerCase() }).lean();
     if (exists) return res.status(409).json({ error: 'هذا البريد مسجّل من قبل' });
     const user = new User({ name: String(name).trim(), email: String(email).toLowerCase(), phone: String(phone) });

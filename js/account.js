@@ -20,7 +20,7 @@
     $('#loginForm').hidden = !login;
     $('#registerForm').hidden = login;
     $('#authTitle').textContent = login ? 'دخول' : 'حساب جديد';
-    $('#authSub').textContent = login ? 'سجّل دخولك عشان تشوف طلباتك السابقة.' : 'اسم، جوال، وباسورد — وخلاص.';
+    $('#authSub').textContent = login ? 'سجّل دخولك عشان تشوف طلباتك السابقة.' : 'اسم، جوال، وباسورد، وخلاص.';
     $('#authSwitchText').textContent = login ? 'ما عندك حساب؟' : 'عندك حساب؟';
     $('#authSwitch').textContent = login ? 'افتح حساب جديد' : 'سجّل دخول';
   }

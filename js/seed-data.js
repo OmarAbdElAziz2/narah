@@ -25,30 +25,30 @@ const NARAH_SEED = {
     instagram: '@narah.pizza',
     instagramUrl: 'https://instagram.com/narah.pizza',
     address: 'الرياض، طريق الملك فهد، حي العليا',
-    openHours: 'يومياً ١٢:٠٠ ظهراً – ٢:٠٠ صباحاً',
-    openHoursShort: '١٢ ظهراً – ٢ ص',
+    openHours: 'يومياً 12:00 ظهراً – 2:00 صباحاً',
+    openHoursShort: '12 ظهراً – 2 ص',
     since: 2014,
     rating: 4.8,
     ratingCount: 2480,
-    heroKicker: 'مخبوزة على ٤٥٠ درجة، على حطب بلوط',
+    heroKicker: 'مخبوزة على 450 درجة، على حطب بلوط',
     heroTitle: 'بيتزا على نار الحطب',
-    heroSub: 'عجينة تتخمّر ٤٨ ساعة، وفرن حطب يشتغل من ٢٠١٤. توصل لبابك في ٤٥ دقيقة، أو تستلمها من أقرب فرع.',
+    heroSub: 'عجينة تتخمّر 48 ساعة، وفرن حطب يشتغل من 2014. توصل لبابك في 45 دقيقة، أو تستلمها من أقرب فرع.',
     storyTitle: 'الفرن اللي بدأت منه الحكاية',
     storyBody: [
-      'بدأنا سنة ٢٠١٤ بفرن واحد في العليا، وحطب بلوط، ووصفة عجينة كتبناها على ورق وعلّقناها على الحيطة. اليوم عندنا ثلاث فروع، ونفس الورقة لسه معلّقة في كل مطبخ.',
-      'العجينة تتخمّر ٤٨ ساعة قبل ما تدخل الفرن، والطماطم سان مارزانو، والموزاريلا توصلنا طازجة مرتين في الأسبوع. ما في شواية غاز، ولا فرن كهربا — كل بيتزا تعدّي على الحطب.'
+      'بدأنا سنة 2014 بفرن واحد في العليا، وحطب بلوط، ووصفة عجينة كتبناها على ورق وعلّقناها على الحيطة. اليوم عندنا ثلاث فروع، ونفس الورقة لسه معلّقة في كل مطبخ.',
+      'العجينة تتخمّر 48 ساعة قبل ما تدخل الفرن، والطماطم سان مارزانو، والموزاريلا توصلنا طازجة مرتين في الأسبوع. ما في شواية غاز، ولا فرن كهربا، كل بيتزا تعدّي على الحطب.'
     ],
-    storySignature: 'خالد الحربي — الشيف المؤسس',
+    storySignature: 'خالد الحربي، الشيف المؤسس',
     ctaTitle: 'جوعان؟ النار جاهزة',
     ctaBody: 'اطلب من المنيو أو اتصل على الفرع الأقرب، وبيتزاك تطلع من الفرن على طول.',
-    footerNote: 'نارَة — بيتزا على نار الحطب. جميع الحقوق محفوظة.'
+    footerNote: 'نارَة، بيتزا على نار الحطب. جميع الحقوق محفوظة.'
 ,
 
     /* وعد نارَة — يظهر تحت الهيرو */
     promise: [
-    { icon: 'clock', title: 'توصيل في ٤٥ دقيقة', text: 'داخل الرياض، أو التوصيل علينا' },
-    { icon: 'dough', title: 'عجينة ٤٨ ساعة', text: 'تخمير بطيء، بدون إضافات' },
-    { icon: 'fire', title: 'حطب بلوط طبيعي', text: 'فرن حجري على ٤٥٠ درجة' }
+    { icon: 'clock', title: 'توصيل في 45 دقيقة', text: 'داخل الرياض، أو التوصيل علينا' },
+    { icon: 'dough', title: 'عجينة 48 ساعة', text: 'تخمير بطيء، بدون إضافات' },
+    { icon: 'fire', title: 'حطب بلوط طبيعي', text: 'فرن حجري على 450 درجة' }
     ]
   },
 
@@ -72,7 +72,7 @@ const NARAH_SEED = {
       rating: 4.9,
       ratingCount: 412,
       badge: 'الأكثر طلباً',
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: true,
       available: true,
       order: 1
@@ -87,7 +87,7 @@ const NARAH_SEED = {
       rating: 4.8,
       ratingCount: 368,
       badge: 'الأكثر طلباً',
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: true,
       available: true,
       order: 2
@@ -102,7 +102,7 @@ const NARAH_SEED = {
       rating: 4.7,
       ratingCount: 244,
       badge: 'الأكثر طلباً',
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: true,
       available: true,
       order: 3
@@ -117,7 +117,7 @@ const NARAH_SEED = {
       rating: 4.9,
       ratingCount: 198,
       badge: 'اختيار الشيف',
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: true,
       available: true,
       order: 4
@@ -132,7 +132,7 @@ const NARAH_SEED = {
       rating: 4.8,
       ratingCount: 302,
       badge: 'الأكثر طلباً',
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: true,
       available: true,
       order: 5
@@ -147,7 +147,7 @@ const NARAH_SEED = {
       rating: 4.9,
       ratingCount: 176,
       badge: 'الأكثر طلباً',
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: true,
       available: true,
       order: 6
@@ -161,7 +161,7 @@ const NARAH_SEED = {
       category: 'pizza',
       rating: 4.6,
       ratingCount: 156,
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: false,
       available: true,
       order: 7
@@ -175,7 +175,7 @@ const NARAH_SEED = {
       category: 'pizza',
       rating: 4.7,
       ratingCount: 289,
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: false,
       available: true,
       order: 8
@@ -183,13 +183,13 @@ const NARAH_SEED = {
     {
       id: 'smoked-beef',
       name: 'لحم مدخّن',
-      description: 'لحم بقري مدخّن ٨ ساعات، بصل مكرمل، وصوص باربكيو',
+      description: 'لحم بقري مدخّن 8 ساعات، بصل مكرمل، وصوص باربكيو',
       price: 56,
       image: 'img/p-smoked.jpg',
       category: 'pizza',
       rating: 4.8,
       ratingCount: 211,
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: false,
       available: true,
       order: 9
@@ -197,14 +197,14 @@ const NARAH_SEED = {
     {
       id: 'family-board',
       name: 'لوح العائلة',
-      description: 'بيتزا ٥٠ سم بنصفين: مارغريتا وبيبروني، تكفي ٤ أشخاص',
+      description: 'بيتزا 50 سم بنصفين: مارغريتا وبيبروني، تكفي 4 أشخاص',
       price: 89,
       image: 'img/p-board.jpg',
       category: 'pizza',
       rating: 4.7,
       ratingCount: 134,
       badge: 'للعزائم',
-      size: '٥٠ سم',
+      size: '50 سم',
       featured: false,
       available: true,
       order: 10
@@ -218,7 +218,7 @@ const NARAH_SEED = {
       category: 'pizza',
       rating: 4.5,
       ratingCount: 98,
-      size: '٣٢ سم',
+      size: '32 سم',
       featured: false,
       available: true,
       order: 11
@@ -265,7 +265,7 @@ const NARAH_SEED = {
     {
       id: 'mint-lemonade',
       name: 'ليمون بالنعناع',
-      description: 'ليمون طازج، نعناع، وثلج مجروش — ٤٠٠ مل',
+      description: 'ليمون طازج، نعناع، وثلج مجروش، 400 مل',
       price: 14,
       image: 'img/d-lemonade.jpg',
       category: 'drinks',
@@ -278,7 +278,7 @@ const NARAH_SEED = {
     {
       id: 'tiramisu',
       name: 'تيراميسو',
-      description: 'قهوة، ماسكاربوني، وكاكاو — محضّر يومياً',
+      description: 'قهوة، ماسكاربوني، وكاكاو، محضّر يومياً',
       price: 24,
       image: 'img/d-tiramisu.jpg',
       category: 'desserts',
@@ -311,7 +311,7 @@ const NARAH_SEED = {
       area: 'العليا',
       address: 'طريق الملك فهد، مقابل برج المملكة',
       phone: '011 488 2210',
-      hours: '١٢:٠٠ ظهراً – ٢:٠٠ صباحاً',
+      hours: '12:00 ظهراً – 2:00 صباحاً',
       image: 'img/branch-olaya.jpg',
       mapUrl: 'https://maps.google.com/?q=NARAH+pizza+Olaya+Riyadh',
       open: true,
@@ -324,7 +324,7 @@ const NARAH_SEED = {
       area: 'النرجس',
       address: 'طريق أنس بن مالك، حي النرجس',
       phone: '011 233 6614',
-      hours: '١:٠٠ ظهراً – ١:٠٠ صباحاً',
+      hours: '1:00 ظهراً – 1:00 صباحاً',
       image: 'img/branch-narjis.jpg',
       mapUrl: 'https://maps.google.com/?q=NARAH+pizza+Narjis+Riyadh',
       open: true,
@@ -337,7 +337,7 @@ const NARAH_SEED = {
       area: 'الروضة',
       address: 'شارع الأمير سلطان، بجوار بارك أفنيو',
       phone: '011 454 9077',
-      hours: '١٢:٣٠ ظهراً – ١٢:٣٠ صباحاً',
+      hours: '12:30 ظهراً – 12:30 صباحاً',
       image: 'img/branch-rawda.jpg',
       mapUrl: 'https://maps.google.com/?q=NARAH+pizza+Rawda+Riyadh',
       open: true,
@@ -361,7 +361,7 @@ const NARAH_SEED = {
       name: 'عبدالله الشمري',
       city: 'الرياض',
       rating: 5,
-      text: 'طلبت لوح العائلة للعشاء ووصل قبل ٤٠ دقيقة وهو حار. البوراتا لازم تجربها.',
+      text: 'طلبت لوح العائلة للعشاء ووصل قبل 40 دقيقة وهو حار. البوراتا لازم تجربها.',
       date: '2026-12-04',
       approved: true,
       order: 2
@@ -426,7 +426,7 @@ const NARAH_SEED = {
         name: 'نورة الحربي',
         phone: '055 111 2244',
         area: 'النرجس',
-        address: 'شارع أنس بن مالك، فيلا ١٢',
+        address: 'شارع أنس بن مالك، فيلا 12',
         notes: 'بدون فلفل حار'
       },
       items: [
@@ -448,7 +448,7 @@ const NARAH_SEED = {
         name: 'عبدالله الشمري',
         phone: '055 909 3311',
         area: 'العليا',
-        address: 'برج المملكة، مكتب ١٢٠٤',
+        address: 'برج المملكة، مكتب 1204',
         notes: ''
       },
       items: [

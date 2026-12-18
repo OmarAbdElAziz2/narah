@@ -24,7 +24,7 @@
     '<span class="hero-chip"><span class="chip-ico">' + ui.icons.clock + '</span>' +
       '<span class="chip-txt"><b><span class="num">' + ui.esc(s.deliveryMinutes) + '</span> دقيقة</b><small>توصيل داخل الرياض</small></span></span>' +
     '<span class="hero-chip"><span class="chip-ico">' + ui.icons.fire + '</span>' +
-      '<span class="chip-txt"><b>حطب بلوط</b><small>فرن حجري على ٤٥٠°</small></span></span>';
+      '<span class="chip-txt"><b>حطب بلوط</b><small>فرن حجري على 450°</small></span></span>';
 
   /* promise strip */
   const promise = s.promise || (window.NARAH_SEED && window.NARAH_SEED.promise) || [];

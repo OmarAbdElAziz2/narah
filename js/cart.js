@@ -18,7 +18,7 @@
   /* area + branch selects come from the branch data */
   $('#cArea').innerHTML =
     '<option value="">اختر الحي</option>' +
-    branches.map((b) => '<option value="' + ui.esc(b.area) + '">' + ui.esc(b.area) + ' — ' + ui.esc(b.name) + '</option>').join('') +
+    branches.map((b) => '<option value="' + ui.esc(b.area) + '">' + ui.esc(b.area) + ' · ' + ui.esc(b.name) + '</option>').join('') +
     '<option value="حي آخر">حي آخر داخل الرياض</option>';
   $('#cBranch').innerHTML = branches
     .map((b) => '<option value="' + ui.esc(b.id) + '">' + ui.esc(b.name) + '</option>')
@@ -81,7 +81,7 @@
       '<div class="summary-row"><span>التوصيل</span><span>' + (totals.deliveryFee === 0 ? 'مجاني' : '<span class="num">' + ui.money(totals.deliveryFee) + '</span>') + '</span></div>' +
       '<div class="summary-row total"><span>الإجمالي</span><b class="num">' + ui.money(totals.total) + '</b></div>' +
       (totals.belowMin
-        ? '<p class="note" style="color:#a4551c"><b>الحد الأدنى للطلب ' + settings.minOrder + ' ' + settings.currency + '</b> — زوّد ' + ui.money(settings.minOrder - totals.subtotal) + ' وكمل.</p>'
+        ? '<p class="note" style="color:#a4551c"><b>الحد الأدنى للطلب ' + settings.minOrder + ' ' + settings.currency + '</b>، زوّد ' + ui.money(settings.minOrder - totals.subtotal) + ' وكمل.</p>'
         : '<p class="note">' + (totals.deliveryFee === 0 ? 'التوصيل مجاني على الطلبات فوق ' + settings.freeDeliveryOver + ' ' + settings.currency + '.' : 'التوصيل ' + settings.deliveryFee + ' ' + settings.currency + '، ومجاني فوق ' + settings.freeDeliveryOver + ' ' + settings.currency + '.') + '</p>') +
       '<p class="note">وقت التحضير والتوصيل حوالي ' + settings.deliveryMinutes + ' دقيقة.</p>';
 

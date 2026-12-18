@@ -185,6 +185,7 @@
         (field.step ? ' step="' + esc(field.step) + '"' : '') +
         (field.min != null ? ' min="' + esc(field.min) + '"' : '') +
         (field.placeholder ? ' placeholder="' + esc(field.placeholder) + '"' : '') +
+        (field.ltr ? ' dir="ltr"' : '') +
         list + ' />';
     }
     return '<div class="field' + full + '"><label>' + esc(field.label) + '</label>' + control + (field.help ? '<span class="help">' + esc(field.help) + '</span>' : '') + '</div>';
@@ -260,7 +261,7 @@
       { name: 'name', label: 'اسم الصنف', value: product.name, placeholder: 'مارغريتا الحطب' },
       { name: 'category', label: 'القسم', type: 'select', options: categories, value: product.category },
       { name: 'price', label: 'السعر (' + store.getSettings().currency + ')', type: 'number', step: '1', min: '1', value: product.price },
-      { name: 'size', label: 'الحجم', value: product.size || '٣٢ سم' },
+      { name: 'size', label: 'الحجم', value: product.size || '32 سم' },
       { name: 'description', label: 'الوصف', type: 'textarea', value: product.description, placeholder: 'طماطم سان مارزانو، موزاريلا، ريحان' },
       { name: 'image', label: 'الصورة', value: product.image, list: 'imgList', help: 'مسار من مجلد img أو أي رابط صورة' },
       { name: 'badge', label: 'شارة (اختياري)', value: product.badge || '', placeholder: 'الأكثر طلباً' },
@@ -370,7 +371,7 @@
           return (
             '<tr>' +
               '<td><b>' + esc(category.name) + '</b><div class="muted" dir="ltr">' + esc(category.id) + '</div></td>' +
-              '<td class="muted">' + esc(category.tagline || '—') + '</td>' +
+              '<td class="muted">' + esc(category.tagline || '·') + '</td>' +
               '<td class="num">' + count + '</td>' +
               '<td class="num">' + esc(category.order) + '</td>' +
               '<td class="nowrap">' +
@@ -465,10 +466,10 @@
       { name: 'name', label: 'اسم الفرع', value: branch.name, placeholder: 'فرع العليا' },
       { name: 'area', label: 'الحي', value: branch.area, placeholder: 'العليا' },
       { name: 'address', label: 'العنوان', value: branch.address, full: true, placeholder: 'طريق الملك فهد، مقابل برج المملكة' },
-      { name: 'phone', label: 'جوال الفرع', value: branch.phone, placeholder: '011 488 2210' },
-      { name: 'hours', label: 'ساعات العمل', value: branch.hours, placeholder: '١٢:٠٠ ظهراً – ٢:٠٠ صباحاً' },
+      { name: 'phone', ltr: true, label: 'جوال الفرع', value: branch.phone, placeholder: '011 488 2210' },
+      { name: 'hours', label: 'ساعات العمل', value: branch.hours, placeholder: '12:00 ظهراً – 2:00 صباحاً' },
       { name: 'image', label: 'صورة الفرع', value: branch.image, list: 'imgList' },
-      { name: 'mapUrl', label: 'رابط الخريطة', value: branch.mapUrl, full: true },
+      { name: 'mapUrl', ltr: true, label: 'رابط الخريطة', value: branch.mapUrl, full: true },
       { name: 'open', label: 'الفرع مفتوح', type: 'checkbox', value: branch.open !== false }
     ];
   }
@@ -518,12 +519,12 @@
       { name: 'brand', label: 'الاسم بالإنجليزي', value: settings.brand },
       { name: 'brandAr', label: 'الاسم بالعربي', value: settings.brandAr },
       { name: 'tagline', label: 'الشعار', value: settings.tagline, full: true },
-      { name: 'phone', label: 'جوال المطعم', value: settings.phone },
-      { name: 'phoneLocal', label: 'الرقم المحلي', value: settings.phoneLocal },
-      { name: 'whatsapp', label: 'واتساب', value: settings.whatsapp },
-      { name: 'whatsappLocal', label: 'واتساب المحلي', value: settings.whatsappLocal },
-      { name: 'email', label: 'البريد الإلكتروني', value: settings.email },
-      { name: 'instagram', label: 'انستقرام', value: settings.instagram },
+      { name: 'phone', ltr: true, label: 'جوال المطعم', value: settings.phone },
+      { name: 'phoneLocal', ltr: true, label: 'الرقم المحلي', value: settings.phoneLocal },
+      { name: 'whatsapp', ltr: true, label: 'واتساب', value: settings.whatsapp },
+      { name: 'whatsappLocal', ltr: true, label: 'واتساب المحلي', value: settings.whatsappLocal },
+      { name: 'email', ltr: true, label: 'البريد الإلكتروني', value: settings.email },
+      { name: 'instagram', ltr: true, label: 'انستقرام', value: settings.instagram },
       { name: 'address', label: 'العنوان', value: settings.address, full: true },
       { name: 'openHours', label: 'ساعات العمل', value: settings.openHours, full: true },
       { name: 'deliveryMinutes', label: 'مدة التوصيل (دقيقة)', type: 'number', min: '5', value: settings.deliveryMinutes },
@@ -559,7 +560,7 @@
         if (!String(values[key] || '').trim()) throw new Error('خانة «' + key + '» مطلوبة');
       });
       const minutes = Number(values.deliveryMinutes);
-      if (!isFinite(minutes) || minutes < 5 || minutes > 180) throw new Error('مدة التوصيل بين ٥ و١٨٠ دقيقة');
+      if (!isFinite(minutes) || minutes < 5 || minutes > 180) throw new Error('مدة التوصيل بين 5 و180 دقيقة');
       const fee = Number(values.deliveryFee);
       if (!isFinite(fee) || fee < 0) throw new Error('رسوم التوصيل لازم تكون صفر أو أكثر');
       const minOrder = Number(values.minOrder);

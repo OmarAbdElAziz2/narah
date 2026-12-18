@@ -118,8 +118,8 @@
     const password = String(payload.password || '');
     if (name.length < 3) throw new Error('اكتب اسمك كامل');
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new Error('البريد الإلكتروني غير صحيح');
-    if (!/^0?5\d{8}$/.test(phone.replace(/[\s-]/g, ''))) throw new Error('رقم الجوال لازم يبدأ بـ 05 ويتكون من ١٠ أرقام');
-    if (password.length < 6) throw new Error('كلمة المرور ٦ أحرف على الأقل');
+    if (!/^0?5\d{8}$/.test(phone.replace(/[\s-]/g, ''))) throw new Error('رقم الجوال لازم يبدأ بـ 05 ويتكون من 10 أرقام');
+    if (password.length < 6) throw new Error('كلمة المرور 6 أحرف على الأقل');
     if (API_BASE) {
       try {
         const data = await request('/auth/register', {
@@ -211,14 +211,14 @@
   function validateProduct(input) {
     const name = String(input.name || '').trim();
     if (name.length < 2) throw new Error('اسم الصنف مطلوب');
-    if (name.length > 60) throw new Error('اسم الصنف طويل — ٦٠ حرف كحد أقصى');
+    if (name.length > 60) throw new Error('اسم الصنف طويل، 60 حرف كحد أقصى');
     const price = Number(input.price);
     if (!isFinite(price) || price <= 0) throw new Error('السعر لازم يكون رقم أكبر من صفر');
     if (price > 2000) throw new Error('السعر أكبر من الحد المسموح');
     const category = String(input.category || '');
     if (!getCategories().some((c) => c.id === category)) throw new Error('اختر قسم صحيح');
     const description = String(input.description || '').trim();
-    if (description.length > 160) throw new Error('الوصف طويل — ١٦٠ حرف كحد أقصى');
+    if (description.length > 160) throw new Error('الوصف طويل، 160 حرف كحد أقصى');
     const image = String(input.image || '').trim();
     if (!image) throw new Error('صورة الصنف مطلوبة');
     return { name, price, category, description, image };
@@ -234,7 +234,7 @@
       ...clean,
       rating: Number(input.rating) || 4.5,
       ratingCount: Number(input.ratingCount) || 0,
-      size: input.size || '٣٢ سم',
+      size: input.size || '32 سم',
       badge: input.badge || '',
       featured: !!input.featured,
       available: input.available !== false,
@@ -348,7 +348,7 @@
 
   async function deleteCategory(id) {
     const used = read('products', SEED.products).filter((p) => p.category === id).length;
-    if (used > 0) throw new Error('في ' + used + ' أصناف في القسم ده — انقلها الأول');
+    if (used > 0) throw new Error('في ' + used + ' أصناف في القسم ده، انقلها الأول');
     const rows = read('categories', SEED.categories).filter((c) => c.id !== id);
     write('categories', rows);
     if (API_BASE) {
@@ -368,7 +368,7 @@
     const address = String(input.address || '').trim();
     if (address.length < 5) throw new Error('عنوان الفرع مطلوب');
     const phone = String(input.phone || '').trim();
-    if (!/^0\d{2}\s?\d{3}\s?\d{4}$/.test(phone)) throw new Error('رقم الفرع لازم يكون ١٠ أرقام مثل 011 488 2210');
+    if (!/^0\d{2}\s?\d{3}\s?\d{4}$/.test(phone)) throw new Error('رقم الفرع لازم يكون 10 أرقام مثل 011 488 2210');
     return { name, address, phone, hours: String(input.hours || '').trim() };
   }
 
@@ -511,7 +511,7 @@
     const name = String(c.name || '').trim();
     if (name.length < 3) throw new Error('اكتب اسمك كامل');
     const phone = String(c.phone || '').replace(/[\s-]/g, '');
-    if (!/^0?5\d{8}$/.test(phone)) throw new Error('رقم الجوال لازم يبدأ بـ 05 ويتكون من ١٠ أرقام');
+    if (!/^0?5\d{8}$/.test(phone)) throw new Error('رقم الجوال لازم يبدأ بـ 05 ويتكون من 10 أرقام');
     const area = String(c.area || '').trim();
     if (area.length < 2) throw new Error('اختر الحي');
     const address = String(c.address || '').trim();

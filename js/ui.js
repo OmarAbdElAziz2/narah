@@ -58,7 +58,7 @@
         '<a href="tel:' + esc(s.phone.replace(/\s/g, '')) + '">اتصل بنا <span class="num">' + esc(s.phoneLocal) + '</span></a>' +
       '</div></div>' +
       '<header class="site-head"><div class="wrap">' +
-        '<a class="brand" href="index.html" aria-label="' + esc(s.brandAr) + ' — الصفحة الرئيسية">' +
+        '<a class="brand" href="index.html" aria-label="' + esc(s.brandAr) + ' · الصفحة الرئيسية">' +
           '<span class="brand-latin">' + esc(s.brand) + '</span>' +
           '<span class="brand-ar">' + esc(s.brandAr) + '</span>' +
         '</a>' +
@@ -90,7 +90,7 @@
         '<div class="foot-grid">' +
           '<div class="foot-brand">' +
             '<span class="brand"><span class="brand-latin">' + esc(s.brand) + '</span> <span class="brand-ar">' + esc(s.brandAr) + '</span></span>' +
-            '<p>' + esc(s.tagline) + ' — ' + esc(s.address) + '. ' + esc(s.openHours) + '.</p>' +
+            '<p>' + esc(s.tagline) + '، ' + esc(s.address) + '. ' + esc(s.openHours) + '.</p>' +
           '</div>' +
           '<div class="foot-col"><h4>الموقع</h4><ul>' +
             '<li><a href="menu.html">المنيو</a></li>' +
@@ -100,7 +100,7 @@
             '<li><a href="cart.html">السلة</a></li>' +
           '</ul></div>' +
           '<div class="foot-col"><h4>الفروع</h4><ul>' +
-            branches.map((b) => '<li><a href="' + esc(b.mapUrl) + '" target="_blank" rel="noopener">' + esc(b.name) + ' — ' + esc(b.area) + '</a></li>').join('') +
+            branches.map((b) => '<li><a href="' + esc(b.mapUrl) + '" target="_blank" rel="noopener">' + esc(b.name) + ' · ' + esc(b.area) + '</a></li>').join('') +
           '</ul></div>' +
           '<div class="foot-col"><h4>تواصل</h4><ul>' +
             '<li><a class="tel" href="tel:' + esc(s.phone.replace(/\s/g, '')) + '">' + esc(s.phoneLocal) + '</a></li>' +
